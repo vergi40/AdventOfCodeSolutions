@@ -40,6 +40,7 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2026", "2026", "{222E330D-6E77-4B04-A25D-52CF99D33939}"
 	ProjectSection(SolutionItems) = preProject
 		Input\2026\01.txt = Input\2026\01.txt
+		Input\2026\02.txt = Input\2026\02.txt
 	EndProjectSection
 EndProject
 Project("{F2A71F9B-5D33-465A-A702-920D77279786}") = "FSharp", "2026\FSharp\FSharp.fsproj", "{211FCB13-BDA9-180D-D086-79CDCB84C9B4}"
